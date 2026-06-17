@@ -10,9 +10,22 @@
 		7E2B43242FE191F000648A3E /* VoltWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VoltWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		7E1A223D2FE2427700C2F4EA /* Exceptions for "VoltWatch" folder in "VoltWatch" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 7E2B43232FE191F000648A3E /* VoltWatch */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		7E2B43262FE191F000648A3E /* VoltWatch */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				7E1A223D2FE2427700C2F4EA /* Exceptions for "VoltWatch" folder in "VoltWatch" target */,
+			);
 			path = VoltWatch;
 			sourceTree = "<group>";
 		};
@@ -254,6 +267,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoltWatch/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -270,6 +284,9 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = voltWatch.interview.test.VoltWatch;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = voltWatch.com.interview;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = voltWatch.com.interview;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=xros*]" = voltWatch.com.interview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
@@ -298,6 +315,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = VoltWatch/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -314,6 +332,9 @@
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = voltWatch.interview.test.VoltWatch;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = voltWatch.com.interview;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=macosx*]" = voltWatch.com.interview;
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=xros*]" = voltWatch.com.interview;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
